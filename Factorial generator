@@ -1,0 +1,21 @@
+#Aim:compute the factorial of a given integer N.
+Date: 13/2/2026
+Coder: Shamal 
+
+print("Factorial Calculator")
+def factorial(n):
+if n < 0:
+   return None
+elif n or n == 1:
+   return 1 
+else:
+  result = 1
+for i in range(2, n + 1):
+  result = i
+return result
+num Int(Input "Enter a positive integer: "))
+fact fectontsl(num)
+if fact is None:
+   print("Factorial is not defined for negative number
+else:
+   print (f"The factorial of num is: (fact)")
